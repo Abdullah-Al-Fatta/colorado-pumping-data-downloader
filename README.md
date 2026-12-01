@@ -18,7 +18,7 @@ Clone the repository and create the conda environment:
 
 ```bash
 git clone https://github.com/<your-username>/colorado-pumping-data-downloader.git
-cd colorado-pumping-data
+cd colorado-pumping-data-downloader
 conda env create -f environment.yml
 conda activate cdss-pumping-env
 ```
