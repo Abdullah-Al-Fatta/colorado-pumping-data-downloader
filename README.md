@@ -17,7 +17,7 @@ The script pulls annual pumping records for all pumping structures (`WELL`, `WEL
 Clone the repository and create the conda environment:
 
 ```bash
-git clone https://github.com/<your-username>/colorado-pumping-data.git
+git clone https://github.com/<your-username>/colorado-pumping-data-downloader.git
 cd colorado-pumping-data
 conda env create -f environment.yml
 conda activate cdss-pumping-env
